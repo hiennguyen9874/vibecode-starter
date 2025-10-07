@@ -54,6 +54,14 @@ All notable changes to this project will be documented in this file.
 - ✅ Records initial research in KB
 - ✅ All content translated to English
 
+#### `/init-feature` (`init-feature.md`) - **NEW**
+
+- ✅ Guided prompts for creating INITIAL.md
+- ✅ Interactive mode for requirements gathering
+- ✅ Quick mode with feature description argument
+- ✅ Validates completeness before finalizing
+- ✅ Alternative to manual INITIAL.md creation
+
 #### `/create-plan` (`create-plan.md`)
 
 - ✅ Creates tasks in `kb/tasks.md`
@@ -100,6 +108,29 @@ All notable changes to this project will be documented in this file.
 - ✅ **Anti-Patterns Section** to avoid common mistakes
 - ✅ **Security & Performance** considerations built-in
 - ✅ **Living Document** approach with status tracking
+
+### 🔄 Workflow Improvements
+
+**Complete 4-Step Workflow:**
+
+1. **`/primer`** - Project initialization (KB structure, codebase analysis)
+2. **`/init-feature`** - Requirements creation (guided prompts for INITIAL.md)
+3. **`/create-plan`** - Plan generation (context-rich PRP with tasks)
+4. **`/execute-plan`** - Implementation (task-by-task with validation)
+
+**Visual Workflow Diagram:**
+
+- ✅ ASCII art workflow diagram in README
+- ✅ Shows all steps from initialization to completion
+- ✅ Illustrates KB file interactions
+- ✅ Command quick reference included
+
+**Improved Documentation:**
+
+- ✅ Each step clearly explained with purpose and output
+- ✅ Alternative manual workflow documented
+- ✅ Example workflow with real feature (JWT auth)
+- ✅ Quick start guide updated with new command
 
 ### 🌍 Internationalization
 

@@ -32,6 +32,16 @@ This will:
 
 ### 2. Define Your Requirements
 
+**Option A: Use Interactive Command (Recommended)**
+
+```bash
+/init-feature "Add user authentication with JWT"
+```
+
+Answer guided prompts to create comprehensive `INITIAL.md`.
+
+**Option B: Edit Manually**
+
 Edit `INITIAL.md` with your feature requirements:
 
 ```markdown
@@ -123,6 +133,7 @@ This will:
 | Command                | Purpose            | When to Use                     |
 | ---------------------- | ------------------ | ------------------------------- |
 | `/primer`              | Initialize project | First time, or new feature area |
+| `/init-feature`        | Create INITIAL.md  | Before planning                 |
 | `/create-plan <file>`  | Generate plan      | After writing requirements      |
 | `/execute-plan <file>` | Implement plan     | After reviewing the plan        |
 
@@ -156,13 +167,28 @@ cat kb/decisions.md
 
 Let's build a user authentication feature:
 
-### 1. Primer
+### 1. Initialize Project (First Time)
 
 ```bash
-/primer "Add user authentication with JWT"
+/primer
 ```
 
-### 2. Requirements (edit INITIAL.md)
+Initializes KB structure and analyzes codebase.
+
+### 2. Define Feature Requirements
+
+```bash
+/init-feature "Add user authentication with JWT"
+```
+
+**Answer prompts like:**
+
+- What is the primary goal? → Enable secure user login
+- Who are the target users? → Application users needing accounts
+- What actions will users take? → Register, login, reset password
+- What are the expected outcomes? → JWT tokens for authentication
+
+**Or edit INITIAL.md manually:**
 
 ```markdown
 ## FEATURE
@@ -181,19 +207,26 @@ POST /api/auth/register
 → Returns: { "user": {...}, "token": "..." }
 ```
 
-### 3. Plan
+### 3. Generate Plan
 
 ```bash
 /create-plan INITIAL.md
 ```
 
-**Output:** `PRPs/user-authentication.md`
+**Output:** `PRPs/user-authentication.md` with:
 
-### 4. Execute
+- Complete context and documentation links
+- Task breakdown
+- Validation gates
+- Security considerations
+
+### 4. Execute Implementation
 
 ```bash
 /execute-plan PRPs/user-authentication.md
 ```
+
+Implements feature with automatic testing and validation.
 
 ### 5. Monitor Progress
 
@@ -245,13 +278,15 @@ Key PRP features:
 
 ## Next Steps
 
-1. ✅ Run `/primer` to initialize
-2. ✅ Fill out `INITIAL.md` with your feature
+1. ✅ Run `/primer` to initialize (first time only)
+2. ✅ Run `/init-feature "your feature"` to create requirements
 3. ✅ Run `/create-plan INITIAL.md` (uses PRP template)
 4. ✅ Review the generated PRP
 5. ✅ Run `/execute-plan PRPs/<feature>.md`
 6. ✅ Monitor `kb/tasks.md` for progress
 7. ✅ Review `kb/validation.md` for test results
+
+**Alternative:** Manually edit `INITIAL.md` instead of using `/init-feature`
 
 ## Pro Tips
 
